@@ -9,7 +9,6 @@ android {
 
 dependencies {
     implementation project(':capgo-capacitor-mute')
-    implementation project(':capgo-capacitor-updater')
 
 }
 
