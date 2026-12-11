@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-mute",
+  "selfPlugin": "@capgo/capacitor-mute",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-native-audio",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-native-audio",
+      "role": "subset",
+      "sharedScope": [
+        "iOS hardware silent/mute switch detection"
+      ],
+      "outOfScope": [
+        "Native audio file playback engine, preloading, and queues"
+      ],
+      "lastReviewedPeerSha": "01b00074c341b75b6538613b78597bfc8a50d9af",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
