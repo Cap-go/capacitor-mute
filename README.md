@@ -117,8 +117,6 @@ https://github.com/akramhussein/Mute/issues/16
 If no answer I will add the code directly to capacitor-mute
 
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -129,6 +127,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-native-audio`](https://github.com/Cap-go/capacitor-native-audio) ([docs](https://capgo.app/docs/plugins/native-audio/)) — Need more than Handling the iOS hardware mute switch (`ignoreSilent` in `native-audio` vs `isMuted()` detection in `mute`)? `@capgo/capacitor-native-audio` includes this plus Full native audio playback engine, queues, background playback, and routing.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
