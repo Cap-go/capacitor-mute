@@ -1,6 +1,10 @@
-# capacitor-mute
+# Capacitor Mute Plugin: Detect Hardware Mute and Ringer State
+
+<a id="capacitor-mute"></a>
 
 Find out if the device is muted before you play sounds in your Capacitor app, so you can show a visual cue instead of a silent alert.
+
+`@capgo/capacitor-mute` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. It detects the iOS hardware mute switch with AudioToolbox and Android ringer mode with `AudioManager`, with no extra permissions required; it is not available on web.
 
 <a href="https://capgo.app/?ref=plugin_mute"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-mute" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -38,9 +42,13 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/mute/
+Read the full [Capacitor Mute plugin documentation](https://capgo.app/docs/plugins/mute/) and [getting started guide](https://capgo.app/docs/plugins/mute/getting-started/) on the Capgo docs.
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
+
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9).
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -52,20 +60,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/mute/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+<a id="install"></a>
 
-v9 of `@capgo/capacitor-mute` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-mute@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Mute plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -116,6 +113,20 @@ I did open issue in the original repo to see if they can fix it:
 https://github.com/akramhussein/Mute/issues/16
 If no answer I will add the code directly to capacitor-mute
 
+<a id="migrating-from-v8-to-v9"></a>
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-mute` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-mute@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
@@ -127,7 +138,9 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-native-audio`](https://github.com/Cap-go/capacitor-native-audio) ([docs](https://capgo.app/docs/plugins/native-audio/)) — Need more than Handling the iOS hardware mute switch (`ignoreSilent` in `native-audio` vs `isMuted()` detection in `mute`)? `@capgo/capacitor-native-audio` includes this plus Full native audio playback engine, queues, background playback, and routing.
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Mute plugin API
 
 <docgen-index>
 
